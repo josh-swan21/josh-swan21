@@ -1,6 +1,6 @@
 ### Hi, I'm Josh 👋
 
-Analytics engineer in Oklahoma City. By day I build loan operations reporting for a bank: SLA timeliness, booking and servicing volumes, and the automation behind them. On my own time I'm building the data platform for a retail e-commerce business I co-founded.
+Data engineer in Oklahoma City. By day I build loan operations reporting for a bank: SLA timeliness, booking and servicing volumes, and the automation behind them. On my own time I'm building the data platform for a retail e-commerce business I co-founded.
 
 **Working with:** SQL (SQL Server, PostgreSQL, Snowflake) · dbt · Python (pandas) · Power BI · Tableau · Git
 
